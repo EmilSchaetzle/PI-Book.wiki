@@ -1,3 +1,3 @@
 Welcome to the PI-Book wiki!
 
-Questions about this project may be asked to "mail@emilschaetzle.de". (eng/de).
+Questions about this project may be asked to "pibook@emilschaetzle.de". (eng/de).
